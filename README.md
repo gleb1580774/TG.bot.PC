@@ -3,7 +3,7 @@ import psutil
 import time
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 
-API_TOKEN = '8944102823:AAG5eT14GLa3kJeBd_M4ERutNuK7Jx7RXDc'
+API_TOKEN = ''
 
 bot = telebot.TeleBot(API_TOKEN)
 
